@@ -1,0 +1,6 @@
+{
+  "name": "Tumble Rush 3D",
+  "description": "High-energy 3D active ragdoll physics obstacle course game with infinite procedural levels, destructible props, slow-motion stunts, and instant wipeout replays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
